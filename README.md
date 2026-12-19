@@ -1,0 +1,1 @@
+# Software-Requirements-Specification-for-Smart-Queue-Management-System-for-Low-Resource-Environments
